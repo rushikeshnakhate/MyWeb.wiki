@@ -53,35 +53,97 @@ By clicking the Log Out button the user is redirected into the Login page, which
 
 
 
+## Students
+This is the student screen which provides information about student’s data such as Student Name,
+DOB, Gender, Email, Phone, Address, Session, Program, and Semester in the form of rows and
+columns.
+The Insert button enables the user to enter new entries similarly Update button enables the user
+to edit / modify, whereas, Delete button is used for deleting the record
+
+![](https://github.com/rushikeshnakhate/MyWeb/blob/master/images/StudentPage.png)
+
+
+
+##  NewRegistration
+New registration can be done through filling the following form
+![](https://github.com/rushikeshnakhate/MyWeb/blob/master/images/NewRegistration.png)
+
+
+## Updation
+Student data is updated from the form shown below
+![](https://github.com/rushikeshnakhate/MyWeb/blob/master/images/StudentUpdation.png)
+
+
+
+## Teacher
+
+This is the screen which provides records of teachers, such as first name, last name, DOB, Gender,
+email, Phone, Degree, Salary, and Address. There is also an insert button through which we can
+insert new entries for teacher
+
+
+![](https://github.com/rushikeshnakhate/MyWeb/blob/master/images/Teacher.png)
+
+
+## NewRegistration
+New registration of the teacher can be done through filling the following form
+
+![](https://github.com/rushikeshnakhate/MyWeb/blob/master/images/TeacherNewEntry.png)
+
+
+## Updation
+Data is updated from the form shown below.
+![](https://github.com/rushikeshnakhate/MyWeb/blob/master/images/TeacherUpdation.png)
 
 
 
 
+## Subject
+This screen provides information related to subjects such as subject no, subject name, teacher
+name, program and the semester. By clicking the insert button we can easily insert a new entry of
+the subject.
+
+![](https://github.com/rushikeshnakhate/MyWeb/blob/master/images/Subject.png)
+
+
+ Subject entry
+This form is used for entering the information related to particular subject.
+![](https://github.com/rushikeshnakhate/MyWeb/blob/master/images/SubjectEntry.png)
+
+
+
+## Monthlyreport
+From this screen we can search the individual report of a student first by inserting the desire date
+into the text box and then by just clicking the search button we get the monthly report.
+![](https://github.com/rushikeshnakhate/MyWeb/blob/master/images/MonthlyReport.png)
+
+## Overall report
+From this screen we can get the report of all students by just clicking the overall button.
+
+![](https://github.com/rushikeshnakhate/MyWeb/blob/master/images/OverAllReport.png)
 
 
 
 
+## Do Attendance
+This is the screen for Attendance purpose, the name and the program is automatically retrieved
+from the database. If the student was present then the present check box is clicked similarly if
+the student was absent then the absent check box is clicked instead of present check box, by
+clicking the save button information will be stored
+![](https://github.com/rushikeshnakhate/MyWeb/blob/master/images/DoAttendance.png)
 
 
 
 
+## Proposed back End 
 
+To achieve the flow of data and data processing task, I have created a database named
+Attendance_db and inside this database five entities have been created, mentioned below,
+Attendance Database is:
 
+![](https://github.com/rushikeshnakhate/MyWeb/blob/master/images/DataBase1.png)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+![](https://github.com/rushikeshnakhate/MyWeb/blob/master/images/DataBase2.png)
 
 
 
