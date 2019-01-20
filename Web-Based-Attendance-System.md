@@ -27,9 +27,87 @@ automatically
 
 # Front End Design 
 
+Login Page 
+The user must login, for this purpose the log in page is
+created.
+This log in form is made for security purpose i.e. only authenticated users have access into the system,
+i.e. either administrator or the user
+
+
+
+
+## Home Page
+![](https://github.com/rushikeshnakhate/MyWeb/blob/master/images/HomePage.png)
+
 This is the Home screen of the proposed system which consists of seven buttons. In order to go
 to the desired screen; the users just have to click the related button.
 By clicking the Home, Students, Teachers, Subjects, Monthly Report, Overall Report, Do
 Attendance, and the Log Out buttons, their respective screens will appear.
 In home screen there is also a sidebar where users may do new entries or take attendance by
 clicking the Do Attendance button. The sidebar is shown below,
+
+
+
+LogOut
+By clicking the Log Out button the user is redirected into the Login page, which has described
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
