@@ -20,8 +20,10 @@ automatically
 * Apache 
 * MySql 
 * PHP, HTLM , CSS, BOOTSTRAP , JQUERY
+* CodeIgniter
 * PhyMyAdmin 
 * IDE of your choice - Sublime , PhpStorm , Visual Studio Code
+
 
 
 
